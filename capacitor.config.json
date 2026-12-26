@@ -1,0 +1,13 @@
+{
+  "appId": "com.bastiondehierro.juego",
+  "appName": "Bastión de Hierro",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "backgroundColor": "#141210",
+    "allowMixedContent": false
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}

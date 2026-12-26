@@ -1,0 +1,20 @@
+# Node / Capacitor
+node_modules/
+npm-debug.log*
+.DS_Store
+
+# Signing keys (NEVER commit!)
+*.jks
+*.keystore
+key.properties
+
+# Android build outputs & local config
+android/.gradle/
+android/app/build/
+android/build/
+android/local.properties
+android/captures/
+android/.idea/
+*.apk
+*.aab
+*.iml

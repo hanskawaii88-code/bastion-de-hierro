@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Bastión de Hierro</string>
+    <string name="title_activity_main">Bastión de Hierro</string>
+    <string name="package_name">com.bastiondehierro.juego</string>
+    <string name="custom_url_scheme">com.bastiondehierro.juego</string>
+</resources>
